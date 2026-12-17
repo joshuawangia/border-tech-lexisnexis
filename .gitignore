@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+lexisnexis_border_tech_global/
+.env
+*.csv
+*.parquet
+*.jsonl
